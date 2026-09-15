@@ -13,7 +13,6 @@
 * [Arquitectura](Arquitectura)
 * [Modelo de dominio](Modelo-de-dominio)
 * [Diseño técnico](Diseno-tecnico)
-* [Poblamiento asistido por IA](Poblamiento-IA)
 
 ## 💻 Desarrollo
 
