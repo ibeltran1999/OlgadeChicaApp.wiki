@@ -7,7 +7,6 @@
 * [Visión y alcance](Vision-y-alcance)
 * [Requisitos](Requisitos)
 * [Historias de usuario](Historias-de-usuario)
-* [Casos de uso](Casos-de-uso)
 
 ## 🏗️ Diseño
 
