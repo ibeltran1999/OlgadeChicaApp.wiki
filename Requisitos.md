@@ -287,4 +287,108 @@ La información registrada deberá conservarse de acuerdo con las decisiones tom
 
 ## RN-01 — Máximo de tags por filmina
 
-Una fil
+Una filmina podrá tener un máximo de **tres tags** asociados.
+
+---
+
+## RN-02 — Máximo de tags por boceto
+
+Un boceto podrá tener un máximo de **tres tags** asociados.
+
+---
+
+## RN-03 — Tags como entidades reutilizables
+
+Un tag deberá existir como una entidad independiente y podrá estar asociado a múltiples filminas y múltiples bocetos.
+
+---
+
+## RN-04 — Independencia por procedencia
+
+Los registros provenientes de diferentes fuentes deberán conservarse como registros independientes.
+
+El sistema no deberá fusionar o eliminar automáticamente registros cuando exista la posibilidad de que representen el mismo material.
+
+---
+
+## RN-05 — Filminas sin archivo digital
+
+Una filmina podrá registrarse aunque no exista un archivo digital disponible.
+
+La ausencia del archivo no deberá impedir la consulta de la información registrada.
+
+---
+
+## RN-06 — Bocetos sin archivo digital
+
+Un boceto podrá registrarse aunque no exista un archivo digital disponible.
+
+---
+
+## RN-07 — Recursos asociados
+
+Un recurso deberá estar asociado con al menos un elemento de la colección que permita establecer su contexto documental.
+
+---
+
+## RN-08 — Validación del poblamiento asistido por IA
+
+La información generada por el servicio de inteligencia artificial deberá ser validada por la aplicación antes de incorporarse como información de la colección.
+
+La inteligencia artificial no podrá modificar directamente los registros almacenados en la base de datos.
+
+---
+
+# 5. Priorización
+
+Los requisitos podrán priorizarse durante el desarrollo de acuerdo con su importancia para el funcionamiento de la primera versión.
+
+Se propone utilizar las siguientes categorías:
+
+| Prioridad | Descripción                                                                            |
+| --------- | -------------------------------------------------------------------------------------- |
+| **Alta**  | Necesario para el funcionamiento principal de la plataforma.                           |
+| **Media** | Importante para completar una funcionalidad, pero no bloquea el funcionamiento básico. |
+| **Baja**  | Funcionalidad complementaria o susceptible de ser desarrollada posteriormente.         |
+
+La priorización detallada se gestionará en el **Backlog**, mientras que esta página mantiene la especificación de los requisitos que debe cumplir la plataforma.
+
+---
+
+# 6. Trazabilidad
+
+Los requisitos deberán poder relacionarse con las historias de usuario, casos de uso y pruebas correspondientes.
+
+La trazabilidad permitirá verificar que las necesidades identificadas para los usuarios se traduzcan en funcionalidades implementadas y verificables.
+
+Una relación típica será:
+
+```text
+Historia de usuario
+        ↓
+Requisito funcional
+        ↓
+Regla de negocio
+        ↓
+Caso de uso
+        ↓
+Prueba
+        ↓
+Implementación
+```
+
+Por ejemplo:
+
+```text
+HU — Filtrar material por tags
+        ↓
+RF-08 — Buscar y filtrar por tags
+        ↓
+RN-03 — Tags como entidades reutilizables
+        ↓
+CU — Buscar material por tags
+        ↓
+Test — filtrar_filminas_por_tag
+```
+
+Esta trazabilidad se utilizará como mecanismo de control durante el desarrollo y las pruebas de la plataforma.
