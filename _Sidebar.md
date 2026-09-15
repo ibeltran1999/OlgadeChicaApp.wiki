@@ -28,4 +28,3 @@
 ## 🚀 Evolución
 
 * [Backlog](Backlog-y-evolucion)
-* [Decisiones arquitectónicas](Decisiones-arquitectonicas)
