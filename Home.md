@@ -102,7 +102,7 @@ La IA constituye un mecanismo de **poblamiento inicial**, no una dependencia de 
 | ORM                  | SQLAlchemy                           |
 | Base de datos        | SQLite                               |
 | Interfaz             | HTML / CSS / JavaScript              |
-| Pruebas              | Pytest                               |
+| Pruebas              | unittest                             |
 | Control de versiones | Git                                  |
 | Distribución         | Ejecutable e instalador para Windows |
 
