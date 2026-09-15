@@ -43,7 +43,7 @@ La estructura general está compuesta por cuatro capas:
 ```
 
 ### Diagrama de arquitectura
-![Diagrama de arquitectura](images/DiagramaComponentesOdC-V2.png)`
+![Diagrama de arquitectura](images/DiagramaComponentesOdC-V2.png)
 
 ---
 
@@ -240,21 +240,11 @@ El diseño y funcionamiento de este mecanismo se documenta de manera independien
 
 Los siguientes diagramas complementan la descripción de la arquitectura:
 
-### Diagrama de componentes
-
-> **[Insertar aquí imagen del diagrama de componentes]**
->
-> `![Diagrama de componentes](ruta/diagrama-componentes.png)`
-
 ### Diagrama de desarrollo
-
-> **[Insertar aquí imagen del diagrama de desarrollo]**
->
-> `![Diagrama de desarrollo](ruta/diagrama-desarrollo.png)`
+![Diagrama de desarrollo](images/DiagramaDesarrolloOdC-V1.png)
 
 ### Diagrama de despliegue
-
->`![Diagrama de despliegue](ruta/diagrama-despliegue.png)`
+![Diagrama de despliegue](images/DiagramaDespliegueOdC.png)
 
 ---
 
