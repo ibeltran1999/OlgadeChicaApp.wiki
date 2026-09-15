@@ -25,11 +25,11 @@ Estas tareas preparan la estructura necesaria para implementar las historias de 
 
 | ID  | Tarea                                           | Tipo    | Prioridad | Dependencia | Estado    |
 | --- | ----------------------------------------------- | ------- | --------- | ----------- | --------- |
-| T01 | Crear estructura base del proyecto Flask        | Técnica | Must      | —           | Por hacer |
-| T02 | Configurar entorno virtual de Python            | Técnica | Must      | T01         | Por hacer |
-| T03 | Configurar SQLAlchemy                           | Técnica | Must      | T01         | Por hacer |
-| T04 | Configurar base de datos local                  | Técnica | Must      | T03         | Por hacer |
-| T05 | Configurar estructura de pruebas con `unittest` | Técnica | Must      | T01         | Por hacer |
+| T01 | Crear estructura base del proyecto Flask        | Técnica | Must      | —           | Hecho |
+| T02 | Configurar entorno virtual de Python            | Técnica | Must      | T01         | Hecho |
+| T03 | Configurar SQLAlchemy                           | Técnica | Must      | T01         | Hecho |
+| T04 | Configurar base de datos local                  | Técnica | Must      | T03         | Hecho |
+| T05 | Configurar estructura de pruebas con `unittest` | Técnica | Must      | T01         | Hecho |
 | T06 | Configurar datos de prueba con Faker            | Técnica | Should    | T05         | Por hacer |
 
 ---
@@ -40,8 +40,8 @@ Implementación de las entidades que representan los elementos de la colección.
 
 | ID  | Tarea                                              | Tipo       | Prioridad | Dependencia | Estado    |
 | --- | -------------------------------------------------- | ---------- | --------- | ----------- | --------- |
-| T07 | Implementar entidad `Filmina`                      | Desarrollo | Must      | T01         | Por hacer |
-| T08 | Implementar entidad `Boceto`                       | Desarrollo | Must      | T01         | Por hacer |
+| T07 | Implementar entidad `Filmina`                      | Desarrollo | Must      | T01         | Hecho |
+| T08 | Implementar entidad `Boceto`                       | Desarrollo | Must      | T01         | Hecho |
 | T09 | Implementar entidad `Recurso`                      | Desarrollo | Must      | T01         | Por hacer |
 | T10 | Implementar entidad `Tag`                          | Desarrollo | Must      | T01         | Por hacer |
 | T11 | Implementar entidad `Archivo`                      | Desarrollo | Must      | T01         | Por hacer |
