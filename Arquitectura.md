@@ -43,10 +43,7 @@ La estructura general está compuesta por cuatro capas:
 ```
 
 ### Diagrama de arquitectura
-
-> **[Insertar aquí imagen del diagrama de arquitectura por capas]**
->
-> `![Diagrama de arquitectura](images/DiagramaComponentesOdC-V2.png)`
+![Diagrama de arquitectura](images/DiagramaComponentesOdC-V2.png)`
 
 ---
 
