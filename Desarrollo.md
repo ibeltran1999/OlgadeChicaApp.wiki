@@ -71,6 +71,24 @@ En sistemas donde Python se ejecuta mediante `python3`:
 ```bash
 python3 --version
 ```
+### 3.1 Formateo y estilo de codigo
+Para mantener un código consistente y legible, el proyecto utilizará **Black** como herramienta obligatoria de formato en Python.
+
+**Black** automatiza el formateo del código y aplica una convención compatible con **PEP 8**, reduciendo las diferencias entre desarrolladores y evitando discusiones sobre estilo de escritura.
+Con el entorno virtual activado:
+
+```bash
+pip install black
+```
+### 3.2 Uso 
+Para formatear todo el codigo del proyecto:
+```bash
+black .
+```
+### 3.3 Regla del proyecto
+Todo cambio realizado en archivos Python debe pasar la validación de Black antes de integrarse al repositorio.
+
+Esto garantiza que el código se mantenga uniforme, legible y alineado con las buenas prácticas de estilo de Python según PEP 8.
 
 ---
 
@@ -109,8 +127,6 @@ source .venv/bin/activate
 ```
 
 Una vez activado, la terminal debe indicar que se está utilizando el entorno virtual.
-
----
 
 ## 5. Instalación de dependencias
 
@@ -346,3 +362,4 @@ Esta página forma parte de la documentación general de desarrollo y se complem
 * **[Estructura del proyecto](Estructura-del-proyecto)** — describe la organización de directorios, módulos y archivos del código fuente.
 * **[Flujo de trabajo Git](Flujo-de-trabajo-Git)** — describe el proceso utilizado para desarrollar, integrar y versionar cambios.
 * **[Pruebas](Pruebas)** — describe la estrategia de pruebas y la aplicación detallada de TDD.
+
