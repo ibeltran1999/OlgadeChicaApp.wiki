@@ -33,7 +33,7 @@ El dominio está compuesto principalmente por las siguientes entidades:
 
 ## 3. Diagrama del modelo de dominio
 
-![Modelo de dominio](images/DiagramaConceptualOdC-V3.png)`
+![Modelo de dominio](images/DiagramaConceptualOdC-V4.png)`
 
 El diagrama representa las entidades principales del dominio, sus atributos, las relaciones entre ellas y las principales restricciones de cardinalidad.
 
