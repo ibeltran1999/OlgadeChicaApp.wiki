@@ -46,7 +46,7 @@ Implementación de las entidades que representan los elementos de la colección.
 | T10 | Implementar entidad `Tag`                          | Desarrollo | Must      | T01         | Hecho |
 | T11 | Implementar entidad `Archivo`                      | Desarrollo | Must      | T01         | Hecho |
 | T12 | Implementar enumeración de procedencia de filminas | Desarrollo | Must      | T07         | Hecho |
-| T13 | Implementar tipos iniciales de recurso             | Desarrollo | Must      | T09         | Por hacer |
+| T13 | Implementar tipos iniciales de recurso             | Desarrollo | Must      | T09         | Hecho |
 | T14 | Implementar relación filmina–boceto                | Desarrollo | Must      | T07, T08    | Por hacer |
 | T15 | Implementar relación filmina–recurso               | Desarrollo | Must      | T07, T09    | Por hacer |
 | T16 | Implementar relación boceto–recurso                | Desarrollo | Must      | T08, T09    | Por hacer |
