@@ -50,7 +50,7 @@ Implementación de las entidades que representan los elementos de la colección.
 | T14 | Implementar relación filmina–boceto                | Desarrollo | Must      | T07, T08    | Por hacer |
 | T15 | Implementar relación filmina–recurso               | Desarrollo | Must      | T07, T09    | Por hacer |
 | T16 | Implementar relación boceto–recurso                | Desarrollo | Must      | T08, T09    | Por hacer |
-| T17 | Implementar relación filmina–tag                   | Desarrollo | Must      | T07, T10    | Por hacer |
+| T17 | Implementar relación filmina–tag                   | Desarrollo | Must      | T07, T10    | Hecho |
 | T18 | Implementar relación boceto–tag                    | Desarrollo | Must      | T08, T10    | Por hacer |
 
 > **Nota:** `Selección` no se implementa como entidad de dominio. Las selecciones corresponden a una funcionalidad de aplicación que se desarrollará en una épica posterior.
@@ -63,11 +63,11 @@ Implementación y validación de las reglas que garantizan la integridad de la i
 
 | ID  | Tarea                                                | Tipo              | Prioridad | Dependencia   | Estado    |
 | --- | ---------------------------------------------------- | ----------------- | --------- | ------------- | --------- |
-| T19 | Validar máximo de tres tags por filmina              | Prueba/Desarrollo | Must      | T17           | Por hacer |
+| T19 | Validar máximo de tres tags por filmina              | Prueba/Desarrollo | Must      | T17           | Hecho |
 | T20 | Validar máximo de tres tags por boceto               | Prueba/Desarrollo | Must      | T18           | Por hacer |
-| T21 | Impedir asociación de un cuarto tag                  | Prueba/Desarrollo | Must      | T19, T20      | Por hacer |
+| T21 | Impedir asociación de un cuarto tag a una filmina                  | Prueba/Desarrollo | Must      | T19, T20      | Hecho |
 | T22 | Validar independencia de registros según procedencia | Prueba/Desarrollo | Must      | T07, T12      | Por hacer |
-| T23 | Permitir filminas sin archivo digital                | Prueba/Desarrollo | Must      | T07, T11      | Por hacer |
+| T23 | Permitir filminas sin archivo digital                | Prueba/Desarrollo | Must      | T07, T11      | Hecho |
 | T24 | Permitir bocetos sin archivo digital                 | Prueba/Desarrollo | Must      | T08, T11      | Por hacer |
 | T25 | Validar asociación obligatoria de recursos           | Prueba/Desarrollo | Must      | T09, T15, T16 | Por hacer |
 | T26 | Validar reutilización de tags                        | Prueba/Desarrollo | Must      | T17, T18      | Por hacer |
@@ -117,11 +117,11 @@ Implementación del almacenamiento y asociación de archivos digitales.
 
 | ID  | Tarea                                          | Tipo         | Prioridad | Dependencia   | Estado    |
 | --- | ---------------------------------------------- | ------------ | --------- | ------------- | --------- |
-| T48 | Definir comportamiento de registro de filmina  | TDD          | Must      | T07, T22, T23 | Por hacer |
-| T49 | Implementar caso de uso `Registrar Filmina`    | Aplicación   | Must      | T48           | Por hacer |
+| T48 | Definir comportamiento de registro de filmina  | TDD          | Must      | T07, T22, T23 | Hecho |
+| T49 | Implementar caso de uso `Registrar Filmina`    | Aplicación   | Must      | T48           | Hecho |
 | T50 | Validar datos obligatorios y opcionales        | Desarrollo   | Must      | T49           | Por hacer |
-| T51 | Asociar procedencia                            | Desarrollo   | Must      | T49           | Por hacer |
-| T52 | Asociar hasta tres tags                        | Desarrollo   | Must      | T49, T19      | Por hacer |
+| T51 | Asociar procedencia                            | Desarrollo   | Must      | T49           | Hecho |
+| T52 | Asociar hasta tres tags                        | Desarrollo   | Must      | T49, T19      | Hecho |
 | T53 | Asociar archivo digital cuando exista          | Desarrollo   | Must      | T49, T44      | Por hacer |
 | T54 | Persistir filmina registrada                   | Desarrollo   | Must      | T49, T36      | Por hacer |
 | T55 | Crear controlador de filminas                  | Presentación | Must      | T49           | Por hacer |
