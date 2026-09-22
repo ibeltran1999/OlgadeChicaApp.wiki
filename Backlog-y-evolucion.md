@@ -67,7 +67,7 @@ Implementación y validación de las reglas que garantizan la integridad de la i
 | T20 | Validar máximo de tres tags por boceto               | Prueba/Desarrollo | Must      | T18           | Por hacer |
 | T21 | Impedir asociación de un cuarto tag a una filmina                  | Prueba/Desarrollo | Must      | T19, T20      | Hecho |
 | T22 | Validar independencia de registros según procedencia | Prueba/Desarrollo | Must      | T07, T12      | Por hacer |
-| T23 | Permitir filminas sin archivo digital                | Prueba/Desarrollo | Must      | T07, T11      | Hecho |
+| T23 | No permitir creacion de filminas sin archivo digital                | Prueba/Desarrollo | Must      | T07, T11      | Hecho |
 | T24 | Permitir bocetos sin archivo digital                 | Prueba/Desarrollo | Must      | T08, T11      | Por hacer |
 | T25 | Validar asociación obligatoria de recursos           | Prueba/Desarrollo | Must      | T09, T15, T16 | Por hacer |
 | T26 | Validar reutilización de tags                        | Prueba/Desarrollo | Must      | T17, T18      | Por hacer |
