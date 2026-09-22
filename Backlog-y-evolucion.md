@@ -119,10 +119,10 @@ Implementación del almacenamiento y asociación de archivos digitales.
 | --- | ---------------------------------------------- | ------------ | --------- | ------------- | --------- |
 | T48 | Definir comportamiento de registro de filmina  | TDD          | Must      | T07, T22, T23 | Hecho |
 | T49 | Implementar caso de uso `Registrar Filmina`    | Aplicación   | Must      | T48           | Hecho |
-| T50 | Validar datos obligatorios y opcionales        | Desarrollo   | Must      | T49           | Por hacer |
+| T50 | Validar datos obligatorios y opcionales        | Desarrollo   | Must      | T49           | Hecho |
 | T51 | Asociar procedencia                            | Desarrollo   | Must      | T49           | Hecho |
 | T52 | Asociar hasta tres tags                        | Desarrollo   | Must      | T49, T19      | Hecho |
-| T53 | Asociar archivo digital cuando exista          | Desarrollo   | Must      | T49, T44      | Por hacer |
+| T53 | Asociar archivo digital              | Desarrollo   | Must      | T49, T44      | Hecho |
 | T54 | Persistir filmina registrada                   | Desarrollo   | Must      | T49, T36      | Por hacer |
 | T55 | Crear controlador de filminas                  | Presentación | Must      | T49           | Por hacer |
 | T56 | Crear formulario de registro de filmina        | Presentación | Must      | T55           | Por hacer |
