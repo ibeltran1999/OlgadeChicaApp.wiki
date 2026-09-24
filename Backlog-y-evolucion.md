@@ -80,11 +80,11 @@ Implementación de la persistencia de las entidades y sus relaciones.
 
 | ID  | Tarea                                               | Tipo         | Prioridad | Dependencia | Estado    |
 | --- | --------------------------------------------------- | ------------ | --------- | ----------- | --------- |
-| T27 | Crear modelo SQLAlchemy de `Filmina`                | Persistencia | Must      | T07, T03    | Por hacer |
+| T27 | Crear modelo SQLAlchemy de `Filmina`                | Persistencia | Must      | T07, T03    | Hecho |
 | T28 | Crear modelo SQLAlchemy de `Boceto`                 | Persistencia | Must      | T08, T03    | Por hacer |
 | T29 | Crear modelo SQLAlchemy de `Recurso`                | Persistencia | Must      | T09, T03    | Por hacer |
 | T30 | Crear modelo SQLAlchemy de `Tag`                    | Persistencia | Must      | T10, T03    | Por hacer |
-| T31 | Crear modelo SQLAlchemy de `Archivo`                | Persistencia | Must      | T11, T03    | Por hacer |
+| T31 | Crear modelo SQLAlchemy de `Archivo`                | Persistencia | Must      | T11, T03    | Hecho |
 | T32 | Implementar tablas de asociación de tags            | Persistencia | Must      | T17, T18    | Por hacer |
 | T33 | Implementar relaciones filmina–boceto               | Persistencia | Must      | T14         | Por hacer |
 | T34 | Implementar relaciones con recursos                 | Persistencia | Must      | T15, T16    | Por hacer |
@@ -102,10 +102,10 @@ Implementación del almacenamiento y asociación de archivos digitales.
 
 | ID  | Tarea                                            | Tipo       | Prioridad | Dependencia | Estado    |
 | --- | ------------------------------------------------ | ---------- | --------- | ----------- | --------- |
-| T40 | Definir estructura de almacenamiento de archivos | Técnica    | Must      | T01         | Por hacer |
-| T41 | Implementar almacenamiento de archivos           | Desarrollo | Must      | T40         | Por hacer |
-| T42 | Registrar nombre y tipo MIME del archivo         | Desarrollo | Must      | T11, T41    | Por hacer |
-| T43 | Registrar ubicación del archivo                  | Desarrollo | Must      | T11, T41    | Por hacer |
+| T40 | Definir estructura de almacenamiento de archivos | Técnica    | Must      | T01         | Hecho |
+| T41 | Implementar almacenamiento de archivos           | Desarrollo | Must      | T40         | Hecho |
+| T42 | Registrar nombre y tipo MIME del archivo         | Desarrollo | Must      | T11, T41    | Hecho |
+| T43 | Registrar ubicación del archivo                  | Desarrollo | Must      | T11, T41    | Hecho |
 | T44 | Asociar archivo a una filmina                    | Desarrollo | Must      | T07, T41    | Por hacer |
 | T45 | Asociar archivo a un boceto                      | Desarrollo | Must      | T08, T41    | Por hacer |
 | T46 | Asociar archivo a un recurso                     | Desarrollo | Must      | T09, T41    | Por hacer |
@@ -123,11 +123,11 @@ Implementación del almacenamiento y asociación de archivos digitales.
 | T51 | Asociar procedencia                            | Desarrollo   | Must      | T49           | Hecho |
 | T52 | Asociar hasta tres tags                        | Desarrollo   | Must      | T49, T19      | Hecho |
 | T53 | Asociar archivo digital              | Desarrollo   | Must      | T49, T44      | Hecho |
-| T54 | Persistir filmina registrada                   | Desarrollo   | Must      | T49, T36      | Por hacer |
-| T55 | Crear controlador de filminas                  | Presentación | Must      | T49           | Por hacer |
-| T56 | Crear formulario de registro de filmina        | Presentación | Must      | T55           | Por hacer |
-| T57 | Crear vista de registro de filmina             | Presentación | Must      | T56           | Por hacer |
-| T58 | Crear prueba funcional del registro de filmina | Prueba       | Must      | T49, T55      | Por hacer |
+| T54 | Persistir filmina registrada                   | Desarrollo   | Must      | T49, T36      | Hecho |
+| T55 | Crear controlador de filminas                  | Presentación | Must      | T49           | Hecho |
+| T56 | Crear formulario de registro de filmina        | Presentación | Must      | T55           | Hecho |
+| T57 | Crear vista de registro de filmina             | Presentación | Must      | T56           | Hecho |
+| T58 | Crear prueba funcional del registro de filmina | Prueba       | Must      | T49, T55      | Hecho |
 
 ---
 

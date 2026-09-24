@@ -17,6 +17,8 @@ Está orientada principalmente a **investigadores y expertos** que requieren exp
 La primera versión de la plataforma contempla:
 
 * 🖼️ Registrar y consultar **filminas**.
+
+## Funcionalidades Posteriores? 
 * ✏️ Registrar y consultar **bocetos**.
 * 📚 Gestionar **recursos asociados**.
 * 🏷️ Clasificar elementos mediante **tags**.
