@@ -89,7 +89,7 @@ Implementación de la persistencia de las entidades y sus relaciones.
 | T33 | Implementar relaciones filmina–boceto               | Persistencia | Must      | T14         | Por hacer |
 | T34 | Implementar relaciones con recursos                 | Persistencia | Must      | T15, T16    | Por hacer |
 | T35 | Crear migración inicial de base de datos            | Persistencia | Must      | T27-T34     | Por hacer |
-| T36 | Implementar operaciones de persistencia de filminas | Persistencia | Must      | T27, T35    | Por hacer |
+| T36 | Implementar operaciones de persistencia de filminas | Persistencia | Must      | T27, T35    | Hecho |
 | T37 | Implementar operaciones de persistencia de bocetos  | Persistencia | Must      | T28, T35    | Por hacer |
 | T38 | Implementar operaciones de persistencia de recursos | Persistencia | Must      | T29, T35    | Por hacer |
 | T39 | Implementar operaciones de persistencia de tags     | Persistencia | Must      | T30, T35    | Por hacer |
@@ -106,10 +106,10 @@ Implementación del almacenamiento y asociación de archivos digitales.
 | T41 | Implementar almacenamiento de archivos           | Desarrollo | Must      | T40         | Hecho |
 | T42 | Registrar nombre y tipo MIME del archivo         | Desarrollo | Must      | T11, T41    | Hecho |
 | T43 | Registrar ubicación del archivo                  | Desarrollo | Must      | T11, T41    | Hecho |
-| T44 | Asociar archivo a una filmina                    | Desarrollo | Must      | T07, T41    | Por hacer |
+| T44 | Asociar archivo a una filmina                    | Desarrollo | Must      | T07, T41    | Hecho |
 | T45 | Asociar archivo a un boceto                      | Desarrollo | Must      | T08, T41    | Por hacer |
 | T46 | Asociar archivo a un recurso                     | Desarrollo | Must      | T09, T41    | Por hacer |
-| T47 | Permitir registros sin archivo digital           | Desarrollo | Must      | T44-T46     | Por hacer |
+| T47 | Permitir registros sin archivo digital           | Desarrollo | Must      | T44-T46     | Hecho |
 
 ---
 
