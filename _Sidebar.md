@@ -24,6 +24,7 @@
 ## 📦 Distribución
 
 * [Instalación y distribución](Instalacion-y-distribucion)
+* [Migración y entrega continua](Migracion-y-entrega-continua)
 
 ## 🚀 Evolución
 
