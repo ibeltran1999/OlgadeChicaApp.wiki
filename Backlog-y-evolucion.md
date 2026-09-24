@@ -83,9 +83,9 @@ Implementación de la persistencia de las entidades y sus relaciones.
 | T27 | Crear modelo SQLAlchemy de `Filmina`                | Persistencia | Must      | T07, T03    | Hecho |
 | T28 | Crear modelo SQLAlchemy de `Boceto`                 | Persistencia | Must      | T08, T03    | Por hacer |
 | T29 | Crear modelo SQLAlchemy de `Recurso`                | Persistencia | Must      | T09, T03    | Por hacer |
-| T30 | Crear modelo SQLAlchemy de `Tag`                    | Persistencia | Must      | T10, T03    | Por hacer |
+| T30 | Crear modelo SQLAlchemy de `Tag`                    | Persistencia | Must      | T10, T03    | Hecho |
 | T31 | Crear modelo SQLAlchemy de `Archivo`                | Persistencia | Must      | T11, T03    | Hecho |
-| T32 | Implementar tablas de asociación de tags            | Persistencia | Must      | T17, T18    | Por hacer |
+| T32 | Implementar tablas de asociación de tags            | Persistencia | Must      | T17, T18    | Hecho |
 | T33 | Implementar relaciones filmina–boceto               | Persistencia | Must      | T14         | Por hacer |
 | T34 | Implementar relaciones con recursos                 | Persistencia | Must      | T15, T16    | Por hacer |
 | T35 | Crear migración inicial de base de datos            | Persistencia | Must      | T27-T34     | Por hacer |
