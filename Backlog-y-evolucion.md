@@ -68,7 +68,7 @@ Implementación y validación de las reglas que garantizan la integridad de la i
 | T21 | Impedir asociación de un cuarto tag a una filmina                  | Prueba/Desarrollo | Must      | T19, T20      | Hecho |
 | T22 | Validar independencia de registros según procedencia | Prueba/Desarrollo | Must      | T07, T12      | Por hacer |
 | T23 | Permitir creacion de filminas sin archivo digital                | Prueba/Desarrollo | Must      | T07, T11      | Hecho |
-| T24 | Permitir bocetos sin archivo digital                 | Prueba/Desarrollo | Must      | T08, T11      | Por hacer |
+| T24 | Permitir bocetos sin archivo digital                 | Prueba/Desarrollo | Must      | T08, T11      | Hecho |
 | T25 | Validar asociación obligatoria de recursos           | Prueba/Desarrollo | Must      | T09, T15, T16 | Por hacer |
 | T26 | Validar reutilización de tags                        | Prueba/Desarrollo | Must      | T17, T18      | Por hacer |
 
